@@ -1,0 +1,396 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(235, 235, 229);
+}
+
+.head{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+Link{
+    width: 80px;
+    background-color: blue;
+}
+
+/* Page Background Colors */
+.page-background {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, var(--bg-color-1), var(--bg-color-2));
+  transition: background 0.5s ease;
+}
+
+/* Temperature Page - Dark Blue */
+.page-temperature {
+  --bg-color-1: #1a3a52;
+  --bg-color-2: #2c5282;
+}
+
+.page-temperature .head,
+.page-temperature h3 {
+  color: #87ceeb;
+  font-weight: 700;
+  background: transparent;
+}
+
+.page-temperature .head {
+  color: #87ceeb;
+}
+
+/* Population Page - Dark Purple Blue */
+.page-population {
+  --bg-color-1: #1a1f3a;
+  --bg-color-2: #2d3561;
+}
+
+.page-population .head,
+.page-population h3 {
+  color: #a8d8ff;
+  font-weight: 700;
+  background: transparent;
+}
+
+.page-population .head {
+  color: #a8d8ff;
+}
+
+/* Gender Page - Dark Teal Blue */
+.page-gender {
+  --bg-color-1: #0d3b42;
+  --bg-color-2: #1a5f6f;
+}
+
+.page-gender .head,
+.page-gender h3 {
+  color: #5dffeb;
+  font-weight: 700;
+  background: transparent;
+}
+
+.page-gender .head {
+  color: #5dffeb;
+}
+
+/* Education Page - Dark Indigo Blue */
+.page-education {
+  --bg-color-1: #1e1b4b;
+  --bg-color-2: #312e81;
+}
+
+.page-education .head,
+.page-education h3 {
+  color: #a8d8ff;
+  font-weight: 700;
+  background: transparent;
+}
+
+.page-education .head {
+  color: #a8d8ff;
+}
+
+/* Water Page - Dark Navy Blue */
+.page-water {
+  --bg-color-1: #0f1b2e;
+  --bg-color-2: #1a3a52;
+}
+
+.page-water .head,
+.page-water h3 {
+  color: #87ceeb;
+  font-weight: 700;
+  background: transparent;
+}
+
+.page-water .head {
+  color: #87ceeb;
+}
+
+/* Recipe Page - Dark Slate Blue */
+.page-recipe {
+  --bg-color-1: #2e1a47;
+  --bg-color-2: #3d2463;
+}
+
+.page-recipe .head,
+.page-recipe h3 {
+  color: #d8a8ff;
+  font-weight: 700;
+  background: transparent;
+}
+
+.page-recipe .head {
+  color: #d8a8ff;
+}
+
+/* Master/Home Page - Dark Royal Blue */
+.page-master {
+  --bg-color-1: #1a2a4a;
+  --bg-color-2: #2d4a7f;
+}
+
+.page-master .head,
+.page-master h3 {
+  color: #87ceeb;
+  font-weight: 700;
+  background: transparent;
+}
+
+.page-master .head {
+  color: #87ceeb;
+}
+
+.head{
+    display: flex;
+    gap: 20px;
+    /* padding: 20px; */
+}
+Link{
+    width: 80px;
+    background-color: blue;
+}
+
+p{
+    background-color: blue;
+    color: aliceblue;
+    font-size: 30px;
+}
+
+.glass-btn {
+  padding: 14px 40px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.glass-btn:hover {
+  /* transform: scale(1.002); */
+  box-shadow: 0 12px 40px rgba(31, 38, 135, 0.6);
+}
+
+/* Active click effect */
+.glass-btn:active {
+  transform: scale(1.05);
+}
+
+/* Weather Container */
+.weather-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  gap: 30px;
+}
+
+/* Input Section */
+.input-section {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  background: rgba(30, 30, 60, 0.4);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(135, 206, 235, 0.3);
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+}
+
+/* City Input Field */
+.city-input {
+  padding: 15px 20px;
+  font-size: 16px;
+  border: 2px solid #4169e1;
+  border-radius: 50px;
+  background: rgba(20, 20, 40, 0.8);
+  color: #87ceeb;
+  outline: none;
+  transition: all 0.3s ease;
+  min-width: 250px;
+  box-shadow: 0 4px 15px rgba(65, 105, 225, 0.3);
+}
+
+.city-input:focus {
+  border-color: #87ceeb;
+  box-shadow: 0 6px 25px rgba(135, 206, 235, 0.5);
+  transform: translateY(-2px);
+  background: rgba(20, 20, 40, 1);
+  color: #87ceeb;
+}
+
+.city-input::placeholder {
+  color: #666;
+}
+
+/* Proceed Button */
+.proceed-btn {
+  padding: 15px 35px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #4169e1, #6a5acd);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(65, 105, 225, 0.4);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.proceed-btn:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(65, 105, 225, 0.6);
+  background: linear-gradient(135deg, #6a5acd, #4169e1);
+}
+
+.proceed-btn:active:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(65, 105, 225, 0.4);
+}
+
+.proceed-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Temperature Display */
+.temp-display {
+  animation: slideIn 0.5s ease;
+  padding: 40px 50px;
+  border-radius: 20px;
+  border: 2px solid rgba(102, 126, 234, 0.3);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.15);
+}
+
+/* Hot Temperature (30°C and above) - Red/Orange */
+.temp-display.temp-hot {
+  background: linear-gradient(135deg, rgba(220, 53, 69, 0.2), rgba(255, 107, 107, 0.2));
+  border-color: rgba(255, 107, 107, 0.6);
+  box-shadow: 0 8px 32px rgba(255, 107, 107, 0.3);
+}
+
+/* Moderate Temperature (10°C to 29.9°C) - Blue/Green */
+.temp-display.temp-moderate {
+  background: linear-gradient(135deg, rgba(65, 105, 225, 0.2), rgba(72, 209, 204, 0.2));
+  border-color: rgba(102, 205, 170, 0.5);
+  box-shadow: 0 8px 32px rgba(102, 205, 170, 0.2);
+}
+
+/* Cold Temperature (below 10°C) - Cyan/Blue */
+.temp-display.temp-cold {
+  background: linear-gradient(135deg, rgba(64, 224, 208, 0.2), rgba(135, 206, 235, 0.2));
+  border-color: rgba(135, 206, 235, 0.6);
+  box-shadow: 0 8px 32px rgba(135, 206, 235, 0.3);
+}
+
+/* Very High Data - Red/Orange */
+.temp-display.data-very-high {
+  background: linear-gradient(135deg, rgba(220, 53, 69, 0.2), rgba(255, 107, 107, 0.2));
+  border-color: rgba(255, 107, 107, 0.6);
+  box-shadow: 0 8px 32px rgba(255, 107, 107, 0.3);
+}
+
+/* High Data - Green */
+.temp-display.data-high {
+  background: linear-gradient(135deg, rgba(72, 209, 204, 0.2), rgba(102, 205, 170, 0.2));
+  border-color: rgba(102, 205, 170, 0.6);
+  box-shadow: 0 8px 32px rgba(102, 205, 170, 0.3);
+}
+
+/* Medium Data - Purple/Blue */
+.temp-display.data-medium {
+  background: linear-gradient(135deg, rgba(65, 105, 225, 0.2), rgba(138, 43, 226, 0.2));
+  border-color: rgba(138, 105, 225, 0.6);
+  box-shadow: 0 8px 32px rgba(138, 105, 225, 0.3);
+}
+
+/* Low Data - Cyan/Blue */
+.temp-display.data-low {
+  background: linear-gradient(135deg, rgba(64, 224, 208, 0.2), rgba(135, 206, 235, 0.2));
+  border-color: rgba(135, 206, 235, 0.6);
+  box-shadow: 0 8px 32px rgba(135, 206, 235, 0.3);
+}
+
+.temp-text {
+  font-size: 48px;
+  color: #a8d8ff;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.temp-display.temp-hot .temp-text {
+  color: #ff6b6b;
+}
+
+.temp-display.temp-cold .temp-text {
+  color: #87ceeb;
+}
+
+.temp-display.data-very-high .temp-text {
+  color: #ff6b6b;
+}
+
+.temp-display.data-high .temp-text {
+  color: #5dffeb;
+}
+
+.temp-display.data-low .temp-text {
+  color: #87ceeb;
+}
+
+/* Additional info text for components */
+.education-info,
+.water-info,
+.data-info {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 18px;
+  color: #87ceeb;
+  background: transparent;
+  font-weight: 500;
+}
+
+/* Recipe Image */
+.recipe-image {
+  width: 100%;
+  max-width: 400px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-top: 20px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  background: transparent;
+}
+
+/* Animation */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
